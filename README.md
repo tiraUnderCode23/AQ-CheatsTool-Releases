@@ -1,2 +1,1 @@
-# AQ-CheatsTool-Releases
-Public AQCheatsTool signed-digest update channel
+# AQ///bimmer Tool 9.0.52
